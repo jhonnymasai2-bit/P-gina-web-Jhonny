@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistemas Informáticos</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+    }
+
+    /* Encabezado */
+    header {
+        background-color: #ff5722;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    header p {
+        margin: 5px 0 0;
+        font-size: 1.2rem;
+    }
+
+    /* Contenedor de cuadrícula */
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        padding: 20px;
+        background-color: #2e3da1;
+    }
+
+    /* Cada tarjeta */
+    .grid-item {
+        background-color: #3f51b5;
+        border-radius: 8px;
+        text-align: center;
+        color: white;
+        padding: 20px;
+        text-decoration: none;
+        transition: transform 0.2s;
+    }
+
+    .grid-item:hover {
+        transform: scale(1.05);
+        background-color: #5c6bc0;
+    }
+
+    /* Número */
+    .grid-item .number {
+        font-size: 3rem;
+        font-weight: bold;
+        opacity: 0.4;
+    }
+
+    /* Imagen */
+    .grid-item img {
+        width: 80px;
+        height: 80px;
+        margin: 10px 0;
+    }
+
+    /* Texto */
+    .grid-item p {
+        font-size: 1rem;
+        margin-top: 5px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+   
+    <p>Sistemas Informáticos</p>
+</header>
+
+<div class="grid-container">
+    <a href="introduccion.html" class="grid-item">
+        <div class="number">1</div>
+        <img src="https://via.placeholder.com/80" alt="Introducción">
+        <p>Introducción</p>
+    </a>
+    <a href="mision.html" class="grid-item">
+        <div class="number">2</div>
+        <img src="https://via.placeholder.com/80" alt="Misión">
+        <p>Misión</p>
+    </a>
+    <a href="vision.html" class="grid-item">
+        <div class="number">3</div>
+        <img src="https://via.placeholder.com/80" alt="Visión">
+        <p>Visión</p>
+    </a>
+    <a href="objetivo-general.html" class="grid-item">
+        <div class="number">4</div>
+        <img src="https://via.placeholder.com/80" alt="Objetivo General">
+        <p>Objetivo General</p>
+    </a>
+    <a href="objetivos-especificos.html" class="grid-item">
+        <div class="number">5</div>
+        <img src="https://via.placeholder.com/80" alt="Objetivos Específicos">
+        <p>Objetivos Específicos</p>
+    </a>
+</div>
+
+</body>
+</html>
